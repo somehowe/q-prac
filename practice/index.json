@@ -3,6 +3,17 @@
   "entries": [
     {
       "kind": "quant",
+      "at": "2026-12-24T22:29:01.990Z",
+      "day": "2026-12-24",
+      "id": "q-probability-of-unfair-coin-i",
+      "url": "https://quantquestions.io/problems/probability-of-unfair-coin-i",
+      "title": "Probability of Unfair Coin I",
+      "difficulty": "Easy",
+      "topic": "Probability",
+      "editedAt": "2026-12-24T22:29:01.990Z"
+    },
+    {
+      "kind": "quant",
       "at": "2026-12-24T22:26:54.470Z",
       "day": "2026-12-24",
       "id": "q-increasing-dice-order-i",
