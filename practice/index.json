@@ -1,0 +1,2981 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "kind": "zetamac",
+      "at": "2026-12-24T17:11:11.571Z",
+      "day": "2026-12-24",
+      "id": "z-889902f5-6204-4b23-bdf4-1c94bbea1805",
+      "score": 37,
+      "duration": 120,
+      "averageMs": 3180,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-24T16:59:50.416Z",
+      "day": "2026-12-24",
+      "id": "z-37132da2-7ea5-45e5-bee2-4dececa81829",
+      "score": 25,
+      "duration": 120,
+      "averageMs": 4571,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-24T16:27:30.544Z",
+      "day": "2026-12-24",
+      "id": "z-1ad5a0fc-0b0b-4ebe-af16-c2a769ba562c",
+      "score": 32,
+      "duration": 120,
+      "averageMs": 3488,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-14T03:31:25.939Z",
+      "day": "2026-12-13",
+      "id": "z-f620fa11-70fa-489a-b423-982346c29bf6",
+      "score": 48,
+      "duration": 120,
+      "averageMs": 2486,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-10T02:30:35.186Z",
+      "day": "2026-12-09",
+      "id": "z-b93b8499-d096-43e1-887c-124a54aa2e0b",
+      "score": 31,
+      "duration": 120,
+      "averageMs": 3841,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-10T02:28:26.757Z",
+      "day": "2026-12-09",
+      "id": "z-56137c86-e4ae-4baa-b95a-548e6d8d1699",
+      "score": 41,
+      "duration": 120,
+      "averageMs": 2879,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-09T15:00:43.647Z",
+      "day": "2026-12-09",
+      "id": "z-9048406c-c2ae-43fe-8b23-b5fab9570929",
+      "score": 42,
+      "duration": 120,
+      "averageMs": 2778,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-06T05:04:43.032Z",
+      "day": "2026-12-05",
+      "id": "z-563abda4-8fa3-45f5-9f4a-5647ab40ebad",
+      "score": 32,
+      "duration": 120,
+      "averageMs": 3723,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-06T05:02:38.458Z",
+      "day": "2026-12-05",
+      "id": "z-334bbc7c-52fa-4fe6-8342-50cada151777",
+      "score": 42,
+      "duration": 120,
+      "averageMs": 2812,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-06T04:01:11.314Z",
+      "day": "2026-12-05",
+      "id": "z-e9248152-bcc6-42fd-9f85-f9e215a8d914",
+      "score": 37,
+      "duration": 120,
+      "averageMs": 3154,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-06T03:59:04.193Z",
+      "day": "2026-12-05",
+      "id": "z-0a811173-58e3-4ef6-b6c2-74dd7c320fb2",
+      "score": 45,
+      "duration": 120,
+      "averageMs": 2661,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-05T18:50:55.787Z",
+      "day": "2026-12-05",
+      "id": "z-aaeaa591-1039-4d45-9bd2-cc9550e42e59",
+      "score": 33,
+      "duration": 120,
+      "averageMs": 3387,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-05T18:48:35.316Z",
+      "day": "2026-12-05",
+      "id": "z-056f5d6e-94a8-4e63-963e-14ece8cb6ea0",
+      "score": 44,
+      "duration": 120,
+      "averageMs": 2665,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-05T18:45:39.265Z",
+      "day": "2026-12-05",
+      "id": "z-64c13d80-f811-422e-9a8a-369d2f56e4e8",
+      "score": 42,
+      "duration": 120,
+      "averageMs": 2850,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-05T18:20:05.844Z",
+      "day": "2026-12-05",
+      "id": "z-6a004fd5-c5ff-4914-b835-4defda746582",
+      "score": 31,
+      "duration": 120,
+      "averageMs": 3746,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-04T19:34:06.406Z",
+      "day": "2026-12-04",
+      "id": "z-c1ec809e-bf1b-4a7d-8384-feb4b64cd5c2",
+      "score": 37,
+      "duration": 120,
+      "averageMs": 3116,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-04T17:43:58.865Z",
+      "day": "2026-12-04",
+      "id": "z-b314f624-7c07-4c21-b75a-72d87f74e62e",
+      "score": 37,
+      "duration": 120,
+      "averageMs": 3203,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-04T17:38:31.304Z",
+      "day": "2026-12-04",
+      "id": "z-2e3440a7-7821-459d-8606-657e3cb28f5f",
+      "score": 45,
+      "duration": 120,
+      "averageMs": 2655,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-04T17:24:29.197Z",
+      "day": "2026-12-04",
+      "id": "z-4d4fd4b2-eaba-48a8-b3c0-c0b445c91c3a",
+      "score": 33,
+      "duration": 120,
+      "averageMs": 3561,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-04T17:11:03.346Z",
+      "day": "2026-12-04",
+      "id": "z-a5e2159a-c299-4b18-90cf-3cc6034b3228",
+      "score": 45,
+      "duration": 120,
+      "averageMs": 2632,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-04T17:04:24.240Z",
+      "day": "2026-12-04",
+      "id": "z-bc6ba62e-b588-41ad-be22-5606d8c00584",
+      "score": 42,
+      "duration": 120,
+      "averageMs": 2851,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-04T16:53:24.387Z",
+      "day": "2026-12-04",
+      "id": "z-4f72ae12-0e57-4f59-bdfc-0df8fef2f5aa",
+      "score": 40,
+      "duration": 120,
+      "averageMs": 2947,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-04T06:28:31.153Z",
+      "day": "2026-12-03",
+      "id": "z-909a8fb6-d58b-4ba0-816b-d43ceca9eda9",
+      "score": 41,
+      "duration": 120,
+      "averageMs": 2917,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-04T06:08:32.749Z",
+      "day": "2026-12-03",
+      "id": "z-3de85f05-f872-4977-bf98-21cea5c0c875",
+      "score": 49,
+      "duration": 120,
+      "averageMs": 2374,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-04T06:06:27.376Z",
+      "day": "2026-12-03",
+      "id": "z-2003c3f4-0955-4019-b091-a2fe2a75c587",
+      "score": 41,
+      "duration": 120,
+      "averageMs": 2872,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-04T04:44:34.421Z",
+      "day": "2026-12-03",
+      "id": "z-81a549a2-6c7f-418d-ba13-9563d330ea6c",
+      "score": 40,
+      "duration": 120,
+      "averageMs": 2880,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-04T04:42:29.499Z",
+      "day": "2026-12-03",
+      "id": "z-1bff3795-2981-4703-8361-12d740c9d423",
+      "score": 34,
+      "duration": 120,
+      "averageMs": 3333,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-04T04:40:08.091Z",
+      "day": "2026-12-03",
+      "id": "z-54c208a1-323e-4677-8f29-e55ce869d557",
+      "score": 46,
+      "duration": 120,
+      "averageMs": 2569,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-04T00:41:08.292Z",
+      "day": "2026-12-03",
+      "id": "z-813408a4-ef36-43b9-a2c3-55f47343a37d",
+      "score": 43,
+      "duration": 120,
+      "averageMs": 2761,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-04T00:01:05.028Z",
+      "day": "2026-12-03",
+      "id": "z-09c14f7b-d9d1-44f9-943a-a0c06665f46f",
+      "score": 31,
+      "duration": 120,
+      "averageMs": 3865,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-03T23:58:24.433Z",
+      "day": "2026-12-03",
+      "id": "z-e4ad86ad-b8f4-4168-8b8e-930eab3187f9",
+      "score": 44,
+      "duration": 120,
+      "averageMs": 2614,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-03T23:56:13.260Z",
+      "day": "2026-12-03",
+      "id": "z-76dd99a6-68d3-46dd-a181-84f04efb6115",
+      "score": 45,
+      "duration": 120,
+      "averageMs": 2642,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-03T23:53:47.522Z",
+      "day": "2026-12-03",
+      "id": "z-fb59b5da-7455-48a6-9bb4-5ece7fb07ff6",
+      "score": 38,
+      "duration": 120,
+      "averageMs": 2892,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-03T19:31:52.752Z",
+      "day": "2026-12-03",
+      "id": "z-c01c58a9-6c43-4ddd-8fad-293c81224c9d",
+      "score": 39,
+      "duration": 120,
+      "averageMs": 3055,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-03T19:29:35.638Z",
+      "day": "2026-12-03",
+      "id": "z-2274beb7-18a4-41c9-b2a8-44592acbb6d4",
+      "score": 40,
+      "duration": 120,
+      "averageMs": 2897,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-03T19:25:27.522Z",
+      "day": "2026-12-03",
+      "id": "z-2df12f60-b015-42e2-a748-a4d6fb819d03",
+      "score": 41,
+      "duration": 120,
+      "averageMs": 2907,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-03T17:19:46.897Z",
+      "day": "2026-12-03",
+      "id": "z-059eb4df-86e5-4d0f-86d6-e4d4a65ce4f4",
+      "score": 34,
+      "duration": 120,
+      "averageMs": 3494,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-03T17:17:09.531Z",
+      "day": "2026-12-03",
+      "id": "z-7f1510dd-f774-4c11-a2ed-bff34b964cb3",
+      "score": 42,
+      "duration": 120,
+      "averageMs": 2838,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-03T06:08:09.147Z",
+      "day": "2026-12-02",
+      "id": "z-11313593-dba6-4d90-90a6-37d462ca9b16",
+      "score": 41,
+      "duration": 120,
+      "averageMs": 2817,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-03T06:04:18.159Z",
+      "day": "2026-12-02",
+      "id": "z-20aeeb10-a937-471a-a9f8-2ffebda6cd6d",
+      "score": 37,
+      "duration": 120,
+      "averageMs": 3090,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-03T06:01:45.380Z",
+      "day": "2026-12-02",
+      "id": "z-2f52ec35-ef1b-40e8-93d6-4d2aabdf81e4",
+      "score": 40,
+      "duration": 120,
+      "averageMs": 2968,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-03T05:59:15.473Z",
+      "day": "2026-12-02",
+      "id": "z-8f53cd95-3823-461c-9ab1-bf29381aed81",
+      "score": 41,
+      "duration": 120,
+      "averageMs": 2827,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-03T05:57:02.309Z",
+      "day": "2026-12-02",
+      "id": "z-a140fc66-f0bc-476b-ad51-abc081e7e564",
+      "score": 35,
+      "duration": 120,
+      "averageMs": 3380,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-03T05:54:17.780Z",
+      "day": "2026-12-02",
+      "id": "z-29d13152-ec83-4ec7-9fef-4b99fa36bb45",
+      "score": 34,
+      "duration": 120,
+      "averageMs": 3469,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-03T05:52:12.319Z",
+      "day": "2026-12-02",
+      "id": "z-97eeac8e-9f64-42d9-85a2-48704146d8b5",
+      "score": 37,
+      "duration": 120,
+      "averageMs": 3199,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-03T05:48:42.636Z",
+      "day": "2026-12-02",
+      "id": "z-c4189f1b-f932-44e4-a92d-912eda2e3b8b",
+      "score": 39,
+      "duration": 120,
+      "averageMs": 3073,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-03T05:46:35.965Z",
+      "day": "2026-12-02",
+      "id": "z-14cd02e5-7b30-49a5-ad9d-299d5eeb35eb",
+      "score": 44,
+      "duration": 120,
+      "averageMs": 2707,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-03T05:43:18.595Z",
+      "day": "2026-12-02",
+      "id": "z-1bba8437-f8e2-4a69-a6ba-36a3e6b39638",
+      "score": 37,
+      "duration": 120,
+      "averageMs": 3145,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-03T05:39:41.003Z",
+      "day": "2026-12-02",
+      "id": "z-34342018-6098-46be-b400-4b168997fce7",
+      "score": 38,
+      "duration": 120,
+      "averageMs": 3132,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T22:13:57.792Z",
+      "day": "2026-12-02",
+      "id": "z-eae0e4cb-747e-46c8-bf9d-e14380b46282",
+      "score": 33,
+      "duration": 120,
+      "averageMs": 3577,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T21:15:46.154Z",
+      "day": "2026-12-02",
+      "id": "z-377efa26-30fe-4739-9477-1f8c4db124ec",
+      "score": 37,
+      "duration": 120,
+      "averageMs": 3132,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T21:05:40.850Z",
+      "day": "2026-12-02",
+      "id": "z-6fadda17-a7cf-4e67-9fe8-4fc79d686f21",
+      "score": 36,
+      "duration": 120,
+      "averageMs": 3003,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T21:01:10.952Z",
+      "day": "2026-12-02",
+      "id": "z-4ca94768-b14c-4638-ac05-3ef1a83cd5a4",
+      "score": 35,
+      "duration": 120,
+      "averageMs": 3188,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T20:58:52.787Z",
+      "day": "2026-12-02",
+      "id": "z-574cb7f8-d914-4826-89bf-0c7b7b147aef",
+      "score": 40,
+      "duration": 120,
+      "averageMs": 2966,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T20:55:04.775Z",
+      "day": "2026-12-02",
+      "id": "z-7e51a14c-2698-46ad-a01f-9b16b45735b5",
+      "score": 34,
+      "duration": 120,
+      "averageMs": 3451,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T20:47:56.965Z",
+      "day": "2026-12-02",
+      "id": "z-6a04d971-bfd6-403c-ad30-05665ddadf0d",
+      "score": 47,
+      "duration": 120,
+      "averageMs": 2515,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T20:42:44.775Z",
+      "day": "2026-12-02",
+      "id": "z-deadb52a-a950-4183-9ae4-ec51bff4bcbd",
+      "score": 36,
+      "duration": 120,
+      "averageMs": 3142,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T20:40:41.218Z",
+      "day": "2026-12-02",
+      "id": "z-5dcea039-a610-4087-94c1-7cf63f9bf137",
+      "score": 35,
+      "duration": 120,
+      "averageMs": 3364,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T20:15:35.735Z",
+      "day": "2026-12-02",
+      "id": "z-84313b9d-a573-4856-9747-4b4241483d22",
+      "score": 39,
+      "duration": 120,
+      "averageMs": 3016,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T20:11:48.270Z",
+      "day": "2026-12-02",
+      "id": "z-b82d6cdb-e3a8-4cd2-b989-5e57b2a03856",
+      "score": 34,
+      "duration": 120,
+      "averageMs": 3016,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T20:08:46.853Z",
+      "day": "2026-12-02",
+      "id": "z-95454a32-948d-4db7-a278-1913b4299f67",
+      "score": 33,
+      "duration": 120,
+      "averageMs": 3619,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T20:06:27.022Z",
+      "day": "2026-12-02",
+      "id": "z-e8631c2c-752d-4e77-8bb9-323098350a17",
+      "score": 32,
+      "duration": 120,
+      "averageMs": 3323,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T20:03:36.961Z",
+      "day": "2026-12-02",
+      "id": "z-c57a637e-a24e-4578-ac8c-b55dda08c3ee",
+      "score": 34,
+      "duration": 120,
+      "averageMs": 3490,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T20:01:31.892Z",
+      "day": "2026-12-02",
+      "id": "z-bf47ded9-ffbd-4f2d-baab-f5f541b4ad44",
+      "score": 27,
+      "duration": 120,
+      "averageMs": 4376,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T19:59:26.943Z",
+      "day": "2026-12-02",
+      "id": "z-89bd880e-8ee7-4bfe-89ed-c07105b2c8b1",
+      "score": 31,
+      "duration": 120,
+      "averageMs": 3845,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T19:53:49.410Z",
+      "day": "2026-12-02",
+      "id": "z-76086871-f2f0-418d-b62d-b0ebf6b88de4",
+      "score": 35,
+      "duration": 120,
+      "averageMs": 3283,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T19:51:40.835Z",
+      "day": "2026-12-02",
+      "id": "z-06f173b4-1c5b-4ad0-b10b-5800707ad24f",
+      "score": 41,
+      "duration": 120,
+      "averageMs": 2911,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T19:02:38.778Z",
+      "day": "2026-12-02",
+      "id": "z-3828b173-5f31-4198-be21-82616a745935",
+      "score": 7,
+      "duration": 120,
+      "averageMs": 5082,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T17:09:21.248Z",
+      "day": "2026-12-02",
+      "id": "z-57d34464-1245-479b-b448-83ce13a759d1",
+      "score": 31,
+      "duration": 120,
+      "averageMs": 3856,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T17:07:17.258Z",
+      "day": "2026-12-02",
+      "id": "z-79a3131d-26bd-4196-a27c-6cfa8b1984c8",
+      "score": 27,
+      "duration": 120,
+      "averageMs": 4420,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T17:02:10.592Z",
+      "day": "2026-12-02",
+      "id": "z-059f7f2f-c165-4edf-a68c-0ee3a4f50dae",
+      "score": 37,
+      "duration": 120,
+      "averageMs": 3179,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T16:59:56.429Z",
+      "day": "2026-12-02",
+      "id": "z-36753440-1bac-4595-ba44-c8eee7d0404e",
+      "score": 40,
+      "duration": 120,
+      "averageMs": 2910,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T16:57:48.783Z",
+      "day": "2026-12-02",
+      "id": "z-9df74ede-3be8-4b4e-8f8b-40e1452bd965",
+      "score": 43,
+      "duration": 120,
+      "averageMs": 2722,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T06:45:18.880Z",
+      "day": "2026-12-01",
+      "id": "z-ac7194fc-caae-4516-8164-57d0d42e0b60",
+      "score": 34,
+      "duration": 120,
+      "averageMs": 3441,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T05:15:04.443Z",
+      "day": "2026-12-01",
+      "id": "z-c40e4c52-2060-4f4e-ab5d-846a74540047",
+      "score": 37,
+      "duration": 120,
+      "averageMs": 3221,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T05:12:06.962Z",
+      "day": "2026-12-01",
+      "id": "z-e17a5f98-691e-4070-b6b9-5921c350cd6a",
+      "score": 34,
+      "duration": 120,
+      "averageMs": 3484,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T05:08:46.668Z",
+      "day": "2026-12-01",
+      "id": "z-e77843a5-71ed-4f39-8172-c4561bf32418",
+      "score": 31,
+      "duration": 120,
+      "averageMs": 3594,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T05:05:31.941Z",
+      "day": "2026-12-01",
+      "id": "z-90da25da-479b-4d60-bd6d-463c7a927437",
+      "score": 40,
+      "duration": 120,
+      "averageMs": 2936,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T04:59:29.081Z",
+      "day": "2026-12-01",
+      "id": "z-d60f0fdc-1488-4f28-a938-8db75d9604dc",
+      "score": 32,
+      "duration": 120,
+      "averageMs": 3520,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T04:54:44.260Z",
+      "day": "2026-12-01",
+      "id": "z-1825ce4d-116f-4b7a-ac27-d10b48a6b460",
+      "score": 45,
+      "duration": 120,
+      "averageMs": 2652,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T04:44:07.245Z",
+      "day": "2026-12-01",
+      "id": "z-6c2f899d-6a6a-4ea2-b754-e6f2373f9dc0",
+      "score": 37,
+      "duration": 120,
+      "averageMs": 2697,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T04:37:34.914Z",
+      "day": "2026-12-01",
+      "id": "z-b47ed5c5-2b82-4601-823f-631a33effbd2",
+      "score": 34,
+      "duration": 120,
+      "averageMs": 3383,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-02T04:32:25.975Z",
+      "day": "2026-12-01",
+      "id": "z-c676e032-bc3d-49bb-b3e8-d8a4526e9875",
+      "score": 32,
+      "duration": 120,
+      "averageMs": 3741,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-01T22:51:00.296Z",
+      "day": "2026-12-01",
+      "id": "z-de9315d9-f2a1-4f00-97b4-cbd0b260f7df",
+      "score": 29,
+      "duration": 120,
+      "averageMs": 4040,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-01T21:56:11.521Z",
+      "day": "2026-12-01",
+      "id": "z-97511dfc-b12f-4cee-92f2-a9b29129df5a",
+      "score": 18,
+      "duration": 120,
+      "averageMs": 3981,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-01T17:42:35.232Z",
+      "day": "2026-12-01",
+      "id": "z-b57ef634-8129-4196-84cb-ccf8bc14669f",
+      "score": 35,
+      "duration": 120,
+      "averageMs": 3325,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-01T17:31:28.263Z",
+      "day": "2026-12-01",
+      "id": "z-66cca060-6ab4-4f03-b615-c08cb3f26e17",
+      "score": 30,
+      "duration": 120,
+      "averageMs": 3994,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-01T17:29:11.445Z",
+      "day": "2026-12-01",
+      "id": "z-6b212708-abda-4690-8113-53170fd351d1",
+      "score": 31,
+      "duration": 120,
+      "averageMs": 3780,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-01T17:27:01.161Z",
+      "day": "2026-12-01",
+      "id": "z-244449d0-1e6f-46a6-bd24-d64dda33a640",
+      "score": 27,
+      "duration": 120,
+      "averageMs": 4283,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-01T17:23:42.097Z",
+      "day": "2026-12-01",
+      "id": "z-e6615dec-a30f-4006-9e42-d6e2acc8f99e",
+      "score": 30,
+      "duration": 120,
+      "averageMs": 3941,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-01T17:10:52.658Z",
+      "day": "2026-12-01",
+      "id": "z-4defba48-92f8-47b1-8d04-51df0aa75b6b",
+      "score": 40,
+      "duration": 120,
+      "averageMs": 2910,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-01T16:58:16.983Z",
+      "day": "2026-12-01",
+      "id": "z-d94c0515-f09c-4cd8-8aec-45c6d0890389",
+      "score": 33,
+      "duration": 120,
+      "averageMs": 3516,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-01T07:01:18.887Z",
+      "day": "2026-11-30",
+      "id": "z-406c5f57-3859-4173-bbf5-2ff2d632f467",
+      "score": 33,
+      "duration": 120,
+      "averageMs": 3628,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-01T06:56:05.244Z",
+      "day": "2026-11-30",
+      "id": "z-9d430f85-349c-426c-b80f-c01756b417f4",
+      "score": 38,
+      "duration": 120,
+      "averageMs": 2992,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-01T06:11:39.351Z",
+      "day": "2026-11-30",
+      "id": "z-9a1657c3-9d6e-4162-92ad-5d66865823e8",
+      "score": 29,
+      "duration": 120,
+      "averageMs": 4128,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-01T05:57:51.116Z",
+      "day": "2026-11-30",
+      "id": "z-fb40cd72-45c4-48df-8852-74dff8faf1ae",
+      "score": 35,
+      "duration": 120,
+      "averageMs": 3409,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-01T05:54:13.491Z",
+      "day": "2026-11-30",
+      "id": "z-c822a34c-5600-4589-a1e2-b5a6d1bbec13",
+      "score": 27,
+      "duration": 120,
+      "averageMs": 4028,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-01T05:47:38.326Z",
+      "day": "2026-11-30",
+      "id": "z-ffc7bcfc-6635-428c-932c-779cd9e4588d",
+      "score": 36,
+      "duration": 120,
+      "averageMs": 3298,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-01T05:37:48.413Z",
+      "day": "2026-11-30",
+      "id": "z-d679a1a9-295a-4194-9d03-cd72a5494af7",
+      "score": 37,
+      "duration": 120,
+      "averageMs": 3076,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-01T05:30:33.813Z",
+      "day": "2026-11-30",
+      "id": "z-61243d1a-eb58-47d8-8a66-57f8c68acfe4",
+      "score": 37,
+      "duration": 120,
+      "averageMs": 3209,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-01T05:21:38.669Z",
+      "day": "2026-11-30",
+      "id": "z-6148639d-eddd-4a41-bdf1-6c52e4ba6f89",
+      "score": 37,
+      "duration": 120,
+      "averageMs": 3178,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-01T05:11:00.129Z",
+      "day": "2026-11-30",
+      "id": "z-694293c8-dd0a-4736-b887-191c061e317c",
+      "score": 36,
+      "duration": 120,
+      "averageMs": 3295,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-01T05:06:19.162Z",
+      "day": "2026-11-30",
+      "id": "z-c22f25f5-637f-4421-87ac-a13e0fe3499a",
+      "score": 35,
+      "duration": 120,
+      "averageMs": 3184,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-01T05:02:13.159Z",
+      "day": "2026-11-30",
+      "id": "z-aa67fdba-f32a-46ea-b9c1-4c23d5a7bb22",
+      "score": 40,
+      "duration": 120,
+      "averageMs": 2917,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-01T04:58:15.477Z",
+      "day": "2026-11-30",
+      "id": "z-15130bd9-fc32-4116-924b-6dc2bc95bfc0",
+      "score": 35,
+      "duration": 120,
+      "averageMs": 3341,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-01T04:53:52.014Z",
+      "day": "2026-11-30",
+      "id": "z-304ea60d-16e6-48a6-a9cf-e15ba7a84fef",
+      "score": 38,
+      "duration": 120,
+      "averageMs": 3105,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-01T04:45:58.302Z",
+      "day": "2026-11-30",
+      "id": "z-f2644e34-6ee8-49d0-9821-f5237668e98b",
+      "score": 33,
+      "duration": 120,
+      "averageMs": 3603,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-01T04:43:15.564Z",
+      "day": "2026-11-30",
+      "id": "z-ac3fb6c1-35ae-4368-968a-a284ce6a4606",
+      "score": 27,
+      "duration": 120,
+      "averageMs": 4297,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-01T04:28:59.917Z",
+      "day": "2026-11-30",
+      "id": "z-8773fe12-f16c-4bb4-9b23-673aa976a32b",
+      "score": 23,
+      "duration": 120,
+      "averageMs": 5121,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-01T04:26:53.441Z",
+      "day": "2026-11-30",
+      "id": "z-ec4087c4-4d61-49bb-8541-8cecc5924c3f",
+      "score": 32,
+      "duration": 120,
+      "averageMs": 3660,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-01T04:23:57.296Z",
+      "day": "2026-11-30",
+      "id": "z-7277303c-a161-45e6-ada3-0abdbda8e0ae",
+      "score": 34,
+      "duration": 120,
+      "averageMs": 3458,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-01T04:21:26.808Z",
+      "day": "2026-11-30",
+      "id": "z-d3e748b3-27a0-4dcc-8731-66e4eeb396e9",
+      "score": 29,
+      "duration": 120,
+      "averageMs": 4123,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-01T04:19:23.087Z",
+      "day": "2026-11-30",
+      "id": "z-9706b81a-9176-4c5d-9a67-247751d6623c",
+      "score": 30,
+      "duration": 120,
+      "averageMs": 3605,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-01T04:15:58.169Z",
+      "day": "2026-11-30",
+      "id": "z-b8a73db1-eb5d-42c6-abb7-fa5ddefd26b7",
+      "score": 31,
+      "duration": 120,
+      "averageMs": 3866,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-01T04:13:23.752Z",
+      "day": "2026-11-30",
+      "id": "z-1f68d0c6-f030-44c1-bc27-513bc4bc83d7",
+      "score": 27,
+      "duration": 120,
+      "averageMs": 4415,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-30T23:39:22.278Z",
+      "day": "2026-11-30",
+      "id": "z-896bbf80-9974-40db-9460-50906e022e73",
+      "score": 31,
+      "duration": 120,
+      "averageMs": 3779,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-30T23:36:40.031Z",
+      "day": "2026-11-30",
+      "id": "z-1a067b01-620c-472b-9ebc-40d5ff784f67",
+      "score": 32,
+      "duration": 120,
+      "averageMs": 3738,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-30T21:36:59.671Z",
+      "day": "2026-11-30",
+      "id": "z-3f7fa61a-7cda-431c-be54-5fbf01fc3229",
+      "score": 28,
+      "duration": 120,
+      "averageMs": 4154,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-30T21:34:52.429Z",
+      "day": "2026-11-30",
+      "id": "z-bf629235-9437-410d-97ef-958359c2117d",
+      "score": 28,
+      "duration": 120,
+      "averageMs": 4200,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-30T21:30:53.279Z",
+      "day": "2026-11-30",
+      "id": "z-75d5250a-2941-4a84-b232-4341c06c927a",
+      "score": 39,
+      "duration": 120,
+      "averageMs": 2988,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-30T21:28:47.048Z",
+      "day": "2026-11-30",
+      "id": "z-4d95a3d8-e8b0-4684-b537-8e43f609515b",
+      "score": 31,
+      "duration": 120,
+      "averageMs": 3747,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-30T21:26:34.007Z",
+      "day": "2026-11-30",
+      "id": "z-2fa10569-2115-4344-81b3-9facb079c76c",
+      "score": 24,
+      "duration": 120,
+      "averageMs": 4985,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-30T21:22:44.853Z",
+      "day": "2026-11-30",
+      "id": "z-23d5f4f4-2e16-4902-9ea4-716ad4538c5e",
+      "score": 33,
+      "duration": 120,
+      "averageMs": 3625,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-30T21:19:47.329Z",
+      "day": "2026-11-30",
+      "id": "z-3df1cb28-9063-40cc-861d-f0d466867d8b",
+      "score": 37,
+      "duration": 120,
+      "averageMs": 2970,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-30T21:17:03.815Z",
+      "day": "2026-11-30",
+      "id": "z-de0c4f41-b5ba-456d-b303-2d0b09e2f51b",
+      "score": 27,
+      "duration": 120,
+      "averageMs": 4241,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-30T19:33:40.056Z",
+      "day": "2026-11-30",
+      "id": "z-b211d001-3c1e-45ea-a0cc-de88b2bec1da",
+      "score": 37,
+      "duration": 120,
+      "averageMs": 3137,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-30T19:31:29.717Z",
+      "day": "2026-11-30",
+      "id": "z-64d2683b-c902-4432-a18e-c8ca4b4744ed",
+      "score": 33,
+      "duration": 120,
+      "averageMs": 3359,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-30T19:25:34.646Z",
+      "day": "2026-11-30",
+      "id": "z-87b2e4af-3806-4f04-8af5-777801b3155e",
+      "score": 31,
+      "duration": 120,
+      "averageMs": 3829,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-30T19:22:53.973Z",
+      "day": "2026-11-30",
+      "id": "z-19d87686-bb16-4ff5-a714-763790ee2af1",
+      "score": 31,
+      "duration": 120,
+      "averageMs": 3580,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-30T19:20:48.523Z",
+      "day": "2026-11-30",
+      "id": "z-5d3cf3a2-593b-4cd8-b426-f2c9cdc1dfe5",
+      "score": 40,
+      "duration": 120,
+      "averageMs": 2945,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-30T17:20:14.676Z",
+      "day": "2026-11-30",
+      "id": "z-946336a4-d921-41f8-8490-b5b0b942254a",
+      "score": 44,
+      "duration": 120,
+      "averageMs": 2707,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-30T17:00:47.946Z",
+      "day": "2026-11-30",
+      "id": "z-904fde1f-ded5-455d-801b-f0883c3b48fb",
+      "score": 38,
+      "duration": 120,
+      "averageMs": 3026,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-30T06:06:16.129Z",
+      "day": "2026-11-29",
+      "id": "z-df69f79c-0b5f-40e8-be96-c39b9fbd2419",
+      "score": 28,
+      "duration": 120,
+      "averageMs": 4250,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-30T06:03:29.341Z",
+      "day": "2026-11-29",
+      "id": "z-f47177f2-28af-4a5b-86d4-db8d761b3c6e",
+      "score": 40,
+      "duration": 120,
+      "averageMs": 2876,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-30T06:00:39.501Z",
+      "day": "2026-11-29",
+      "id": "z-9fa48ee2-4701-4f0c-85e7-c30733799c07",
+      "score": 36,
+      "duration": 120,
+      "averageMs": 3294,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-30T04:07:41.911Z",
+      "day": "2026-11-29",
+      "id": "z-940a15ef-7e57-4139-88c4-e6da8a49fc9f",
+      "score": 26,
+      "duration": 120,
+      "averageMs": 4528,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-30T01:45:44.724Z",
+      "day": "2026-11-29",
+      "id": "z-dfaf4111-99a0-4e92-a81e-479a121eb928",
+      "score": 34,
+      "duration": 120,
+      "averageMs": 3473,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T23:49:03.570Z",
+      "day": "2026-11-29",
+      "id": "z-b38a8302-c9fd-423c-ad16-ef8ac34654a4",
+      "score": 43,
+      "duration": 120,
+      "averageMs": 2592,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T21:36:03.799Z",
+      "day": "2026-11-29",
+      "id": "z-78aa3dd7-00c4-43f7-aa6d-8d7118b63c59",
+      "score": 21,
+      "duration": 120,
+      "averageMs": 4554,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T21:31:03.890Z",
+      "day": "2026-11-29",
+      "id": "z-05271163-0d19-4ac6-8563-b8af5c2746c4",
+      "score": 35,
+      "duration": 120,
+      "averageMs": 3404,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T21:28:15.669Z",
+      "day": "2026-11-29",
+      "id": "z-972f5297-7d14-48f4-9c57-3970500cb341",
+      "score": 21,
+      "duration": 120,
+      "averageMs": 4988,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T21:25:36.460Z",
+      "day": "2026-11-29",
+      "id": "z-ee4cd5f7-86b1-4a19-8683-4c5a6c82f395",
+      "score": 33,
+      "duration": 120,
+      "averageMs": 3563,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T21:11:13.712Z",
+      "day": "2026-11-29",
+      "id": "z-8d59cd3e-110f-4eab-bea5-352669d6aa25",
+      "score": 23,
+      "duration": 120,
+      "averageMs": 4787,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T21:01:09.140Z",
+      "day": "2026-11-29",
+      "id": "z-40a3a3a9-f5f9-491b-b6c3-a734e8a77fd2",
+      "score": 31,
+      "duration": 120,
+      "averageMs": 3865,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T20:18:13.300Z",
+      "day": "2026-11-29",
+      "id": "z-af3e4874-bad2-40c4-820a-40f2f231c5ee",
+      "score": 26,
+      "duration": 120,
+      "averageMs": 4447,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T20:15:53.818Z",
+      "day": "2026-11-29",
+      "id": "z-11e39431-623c-4f2a-9b15-6184c2dde565",
+      "score": 24,
+      "duration": 120,
+      "averageMs": 4506,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T19:02:37.061Z",
+      "day": "2026-11-29",
+      "id": "z-92fb1a8c-6c96-44ae-b775-c1e9da50bb0f",
+      "score": 27,
+      "duration": 120,
+      "averageMs": 4356,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T19:00:16.607Z",
+      "day": "2026-11-29",
+      "id": "z-80d5c854-996a-4d6a-b742-77f3acc301f0",
+      "score": 30,
+      "duration": 120,
+      "averageMs": 3977,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T18:08:39.611Z",
+      "day": "2026-11-29",
+      "id": "z-c1eaf14f-9741-4367-b884-f489134c8041",
+      "score": 21,
+      "duration": 120,
+      "averageMs": 5687,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T18:04:12.091Z",
+      "day": "2026-11-29",
+      "id": "z-efcb0ae5-8a48-4431-8f37-8a800c2298f2",
+      "score": 32,
+      "duration": 120,
+      "averageMs": 3715,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T17:58:43.873Z",
+      "day": "2026-11-29",
+      "id": "z-8acb4e4a-c9a3-4d4e-b58a-7d19e3236526",
+      "score": 27,
+      "duration": 120,
+      "averageMs": 4427,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T17:55:21.916Z",
+      "day": "2026-11-29",
+      "id": "z-fe22dbb2-8a6c-4cd4-af4f-3d386af402d9",
+      "score": 31,
+      "duration": 120,
+      "averageMs": 3832,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T17:36:55.948Z",
+      "day": "2026-11-29",
+      "id": "z-5becdd22-6c6c-4ccf-a620-1c4e3014c0c8",
+      "score": 22,
+      "duration": 120,
+      "averageMs": 5433,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T17:34:36.980Z",
+      "day": "2026-11-29",
+      "id": "z-9e4ee6b4-e23b-4724-a225-c97be6697e45",
+      "score": 31,
+      "duration": 120,
+      "averageMs": 3844,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T17:30:05.785Z",
+      "day": "2026-11-29",
+      "id": "z-049f9a20-80ac-47fb-bb17-237051ad60ca",
+      "score": 26,
+      "duration": 120,
+      "averageMs": 4564,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T17:27:41.925Z",
+      "day": "2026-11-29",
+      "id": "z-c17e25ed-59ff-4fd1-84e2-7a4a26577db7",
+      "score": 30,
+      "duration": 120,
+      "averageMs": 3795,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T16:33:32.390Z",
+      "day": "2026-11-29",
+      "id": "z-77c9ff33-9377-4d5f-bf68-5a8b7ec61631",
+      "score": 38,
+      "duration": 120,
+      "averageMs": 3004,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T16:14:33.515Z",
+      "day": "2026-11-29",
+      "id": "z-7f731ca0-b6e6-4cd4-b151-860b78b1de04",
+      "score": 20,
+      "duration": 120,
+      "averageMs": 5917,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T15:43:43.322Z",
+      "day": "2026-11-29",
+      "id": "z-1d6cc753-b3ba-4842-b616-238e5eed1ad5",
+      "score": 32,
+      "duration": 120,
+      "averageMs": 3637,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T07:25:25.847Z",
+      "day": "2026-11-28",
+      "id": "z-99216024-f50f-4632-b60e-9fb183fe0c27",
+      "score": 18,
+      "duration": 120,
+      "averageMs": 3923,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T07:23:09.670Z",
+      "day": "2026-11-28",
+      "id": "z-0f589f87-5b8b-4d6d-9523-a5d410570da6",
+      "score": 19,
+      "duration": 120,
+      "averageMs": 6211,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T07:21:01.523Z",
+      "day": "2026-11-28",
+      "id": "z-3f1938a5-43fc-4ba2-ba7a-6c486fabaf9d",
+      "score": 26,
+      "duration": 120,
+      "averageMs": 4276,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T07:18:51.853Z",
+      "day": "2026-11-28",
+      "id": "z-276fe483-7dd0-4c59-9f20-59ea58de045e",
+      "score": 18,
+      "duration": 120,
+      "averageMs": 6327,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T07:16:45.948Z",
+      "day": "2026-11-28",
+      "id": "z-ff88c7b5-ae8e-4347-aeef-4c612829ac0d",
+      "score": 18,
+      "duration": 120,
+      "averageMs": 6519,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T07:14:38.341Z",
+      "day": "2026-11-28",
+      "id": "z-4dfc5b8e-c99c-4c13-8374-22e788224eb2",
+      "score": 26,
+      "duration": 120,
+      "averageMs": 4547,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T07:12:31.286Z",
+      "day": "2026-11-28",
+      "id": "z-e8446a55-e490-41c7-9baa-8452e4d0b8c9",
+      "score": 23,
+      "duration": 120,
+      "averageMs": 5158,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T07:10:10.668Z",
+      "day": "2026-11-28",
+      "id": "z-48066ac2-536d-4636-9dcc-cbe5403358aa",
+      "score": 24,
+      "duration": 120,
+      "averageMs": 4661,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T07:08:01.123Z",
+      "day": "2026-11-28",
+      "id": "z-971059b6-a821-4ac0-9f6c-de091e1a7078",
+      "score": 28,
+      "duration": 120,
+      "averageMs": 4260,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T07:05:56.237Z",
+      "day": "2026-11-28",
+      "id": "z-2938b0f8-3351-4cc0-ac30-e8eb3bfba3b3",
+      "score": 25,
+      "duration": 120,
+      "averageMs": 4687,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T06:30:24.095Z",
+      "day": "2026-11-28",
+      "id": "z-b1785f81-b970-4b93-86e4-677852cccfa6",
+      "score": 21,
+      "duration": 120,
+      "averageMs": 5626,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T06:27:02.410Z",
+      "day": "2026-11-28",
+      "id": "z-b1812de9-2c5d-4241-8fbb-c006bdb70703",
+      "score": 25,
+      "duration": 120,
+      "averageMs": 4477,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T06:24:36.112Z",
+      "day": "2026-11-28",
+      "id": "z-c6a8fbea-ee7d-42e9-a8f2-63350250e009",
+      "score": 22,
+      "duration": 120,
+      "averageMs": 4919,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T06:22:14.702Z",
+      "day": "2026-11-28",
+      "id": "z-b4e0b910-23f6-4d1e-972e-5721c60e032f",
+      "score": 24,
+      "duration": 120,
+      "averageMs": 4725,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T05:42:15.033Z",
+      "day": "2026-11-28",
+      "id": "z-8145765f-0f57-44c1-8c11-1b9db10dc21d",
+      "score": 22,
+      "duration": 120,
+      "averageMs": 5131,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T05:28:40.525Z",
+      "day": "2026-11-28",
+      "id": "z-3878b773-fb2d-48ba-80cd-bf0383107d23",
+      "score": 23,
+      "duration": 120,
+      "averageMs": 5186,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T05:25:35.160Z",
+      "day": "2026-11-28",
+      "id": "z-4f80489c-5485-4b1f-b309-62c2729f3c20",
+      "score": 28,
+      "duration": 120,
+      "averageMs": 4234,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T05:20:25.709Z",
+      "day": "2026-11-28",
+      "id": "z-ec236297-dddf-46ca-a938-3cb3aef2ce9c",
+      "score": 22,
+      "duration": 120,
+      "averageMs": 5270,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T05:16:00.602Z",
+      "day": "2026-11-28",
+      "id": "z-5d3e4e75-8faa-401d-a7fc-a0ad066b177a",
+      "score": 15,
+      "duration": 120,
+      "averageMs": 7649,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T05:12:26.870Z",
+      "day": "2026-11-28",
+      "id": "z-38f7b76e-ecc2-4d57-9870-aa320536033b",
+      "score": 25,
+      "duration": 120,
+      "averageMs": 4749,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T05:09:27.611Z",
+      "day": "2026-11-28",
+      "id": "z-6fd7b8d9-a9ca-4900-92fd-4468d0dfd37c",
+      "score": 29,
+      "duration": 120,
+      "averageMs": 4117,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T04:57:01.208Z",
+      "day": "2026-11-28",
+      "id": "z-e8658fad-d154-4cea-a61a-38ce83b80f5a",
+      "score": 28,
+      "duration": 120,
+      "averageMs": 4269,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T04:53:36.858Z",
+      "day": "2026-11-28",
+      "id": "z-282589c3-ed03-47d5-8059-4579ab2a47b7",
+      "score": 18,
+      "duration": 120,
+      "averageMs": 6586,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T04:36:15.562Z",
+      "day": "2026-11-28",
+      "id": "z-c8019022-613f-4be0-8204-70d665b46e09",
+      "score": 19,
+      "duration": 120,
+      "averageMs": 5975,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T04:31:27.620Z",
+      "day": "2026-11-28",
+      "id": "z-94cf9a52-5d21-4112-87ca-de90930fd639",
+      "score": 21,
+      "duration": 120,
+      "averageMs": 5308,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T04:26:29.120Z",
+      "day": "2026-11-28",
+      "id": "z-1e3326dc-1c8c-4e73-9591-bcdc0afab6b7",
+      "score": 24,
+      "duration": 120,
+      "averageMs": 4119,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-11-29T04:22:02.919Z",
+      "day": "2026-11-28",
+      "id": "z-3a96c23c-4eb7-4a31-b2cb-7b2d0ce0ef1a",
+      "score": 17,
+      "duration": 120,
+      "averageMs": 5051,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "Ranges unavailable"
+    }
+  ]
+}
