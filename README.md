@@ -7,7 +7,7 @@
 
 | Problems solved | Rounds played | Active days | Latest streak | Longest streak |
 | ---: | ---: | ---: | ---: | ---: |
-| 2 | 187 | 11 | 1 | 8 |
+| 2 | 195 | 11 | 1 | 8 |
 
 Latest activity on 2026-12-24. Streaks count consecutive local practice days across both sites.
 
@@ -23,11 +23,11 @@ Latest activity on 2026-12-24. Streaks count consecutive local practice days acr
 
 ### Zetamac
 
-**6,121 correct** in 374 minutes of timed practice.
+**6,263 correct** in 390 minutes of timed practice.
 
 | Duration | Rounds | Best | Average | Latest 10 avg. |
 | ---: | ---: | ---: | ---: | ---: |
-| 120 s | 187 | 49 | 32.7 | 36.7 |
+| 120 s | 195 | 49 | 32.1 | 21.6 |
 
 [Monthly logs](practice/zetamac/) · [Play Zetamac](https://arithmetic.zetamac.com/)
 
@@ -38,14 +38,14 @@ Latest activity on 2026-12-24. Streaks count consecutive local practice days acr
 | 2026-12-24 | [Probability of Unfair Coin I](practice/quantquestions/probability-of-unfair-coin-i.md) | Easy · Probability |
 | 2026-12-24 | [Increasing Dice Order I](practice/quantquestions/increasing-dice-order-i.md) | Easy · Probability |
 | 2026-12-24 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 37 correct |
-| 2026-12-24 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 37 correct |
-| 2026-12-24 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 25 correct |
+| 2026-12-24 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 22 correct |
+| 2026-12-24 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 14 correct |
+| 2026-12-24 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 9 correct |
 | 2026-12-24 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 32 correct |
-| 2026-12-13 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 48 correct |
-| 2026-12-09 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 31 correct |
-| 2026-12-09 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 41 correct |
-| 2026-12-09 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 42 correct |
-| 2026-12-05 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 32 correct |
-| 2026-12-05 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 42 correct |
+| 2026-12-24 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 13 correct |
+| 2026-12-24 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 10 correct |
+| 2026-12-24 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 29 correct |
+| 2026-12-24 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 13 correct |
+| 2026-12-24 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 37 correct |
 
 <!-- quant-practice:end -->
