@@ -2,6 +2,17 @@
   "version": 1,
   "entries": [
     {
+      "kind": "quant",
+      "at": "2026-12-24T22:26:54.470Z",
+      "day": "2026-12-24",
+      "id": "q-increasing-dice-order-i",
+      "url": "https://quantquestions.io/problems/increasing-dice-order-i",
+      "title": "Increasing Dice Order I",
+      "difficulty": "Easy",
+      "topic": "Probability",
+      "editedAt": "2026-12-24T22:26:54.470Z"
+    },
+    {
       "kind": "zetamac",
       "at": "2026-12-24T21:15:02.638Z",
       "day": "2026-12-24",
