@@ -2,6 +2,21 @@
   "version": 1,
   "entries": [
     {
+      "kind": "zetamac",
+      "at": "2026-12-25T00:25:09.502Z",
+      "day": "2026-12-24",
+      "id": "z-2150ca0b-039f-4a6f-9fe2-a75aaf4e2a1b",
+      "score": 38,
+      "duration": 120,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "(2–100) + (2–100) · (2–12) × (2–100)"
+    },
+    {
       "kind": "quant",
       "at": "2026-12-24T22:29:01.990Z",
       "day": "2026-12-24",
