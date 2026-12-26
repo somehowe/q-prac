@@ -7,7 +7,7 @@
 
 | Problems solved | Rounds played | Active days | Latest streak | Longest streak |
 | ---: | ---: | ---: | ---: | ---: |
-| 2 | 205 | 12 | 2 | 8 |
+| 2 | 206 | 12 | 2 | 8 |
 
 Latest activity on 2026-12-25. Streaks count consecutive local practice days across both sites.
 
@@ -23,11 +23,11 @@ Latest activity on 2026-12-25. Streaks count consecutive local practice days acr
 
 ### Zetamac
 
-**6,528 correct** in 410 minutes of timed practice.
+**6,564 correct** in 412 minutes of timed practice.
 
 | Duration | Rounds | Best | Average | Latest 10 avg. |
 | ---: | ---: | ---: | ---: | ---: |
-| 120 s | 205 | 49 | 31.8 | 26.5 |
+| 120 s | 206 | 49 | 31.9 | 26.3 |
 
 [Monthly logs](practice/zetamac/) · [Play Zetamac](https://arithmetic.zetamac.com/)
 
@@ -35,6 +35,7 @@ Latest activity on 2026-12-25. Streaks count consecutive local practice days acr
 
 | Date | Activity | Result |
 | --- | --- | --- |
+| 2026-12-25 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 36 correct |
 | 2026-12-25 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 37 correct |
 | 2026-12-25 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 47 correct |
 | 2026-12-25 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 39 correct |
@@ -46,6 +47,5 @@ Latest activity on 2026-12-25. Streaks count consecutive local practice days acr
 | 2026-12-24 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 24 correct |
 | 2026-12-24 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 38 correct |
 | 2026-12-24 | [Probability of Unfair Coin I](practice/quantquestions/probability-of-unfair-coin-i.md) | Easy · Probability |
-| 2026-12-24 | [Increasing Dice Order I](practice/quantquestions/increasing-dice-order-i.md) | Easy · Probability |
 
 <!-- quant-practice:end -->
