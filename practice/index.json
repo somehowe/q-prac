@@ -3,6 +3,21 @@
   "entries": [
     {
       "kind": "zetamac",
+      "at": "2026-12-26T04:59:33.860Z",
+      "day": "2026-12-25",
+      "id": "z-04a9d47c-ef1a-400d-9a01-ea57946f014f",
+      "score": 35,
+      "duration": 120,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "(2–100) + (2–100) · (2–12) × (2–100)"
+    },
+    {
+      "kind": "zetamac",
       "at": "2026-12-26T04:54:00.700Z",
       "day": "2026-12-25",
       "id": "z-e777edeb-0feb-490d-af41-4560c36fd258",
