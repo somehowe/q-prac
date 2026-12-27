@@ -3,6 +3,36 @@
   "entries": [
     {
       "kind": "zetamac",
+      "at": "2026-12-27T23:15:17.254Z",
+      "day": "2026-12-27",
+      "id": "z-4268284b-8ab0-40aa-9f11-b42cfd35f2ee",
+      "score": 33,
+      "duration": 120,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "(2–100) + (2–100) · (2–12) × (2–100)"
+    },
+    {
+      "kind": "zetamac",
+      "at": "2026-12-27T23:11:49.128Z",
+      "day": "2026-12-27",
+      "id": "z-6daac507-afb5-4d2b-aee9-21d69bc90291",
+      "score": 43,
+      "duration": 120,
+      "operations": [
+        "Addition",
+        "Subtraction",
+        "Multiplication",
+        "Division"
+      ],
+      "settings": "(2–100) + (2–100) · (2–12) × (2–100)"
+    },
+    {
+      "kind": "zetamac",
       "at": "2026-12-27T23:09:37.396Z",
       "day": "2026-12-27",
       "id": "z-ada875bc-d69a-40c2-b4b3-faa53756bc25",
