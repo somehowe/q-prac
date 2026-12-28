@@ -7,7 +7,7 @@
 
 | Problems solved | Rounds played | Active days | Latest streak | Longest streak |
 | ---: | ---: | ---: | ---: | ---: |
-| 2 | 266 | 14 | 4 | 8 |
+| 2 | 267 | 14 | 4 | 8 |
 
 Latest activity on 2026-12-27. Streaks count consecutive local practice days across both sites.
 
@@ -23,11 +23,11 @@ Latest activity on 2026-12-27. Streaks count consecutive local practice days acr
 
 ### Zetamac
 
-**8,846 correct** in 532 minutes of timed practice.
+**8,861 correct** in 534 minutes of timed practice.
 
 | Duration | Rounds | Best | Average | Latest 10 avg. |
 | ---: | ---: | ---: | ---: | ---: |
-| 120 s | 266 | 51 | 33.3 | 41.6 |
+| 120 s | 267 | 51 | 33.2 | 38.9 |
 
 [Monthly logs](practice/zetamac/) · [Play Zetamac](https://arithmetic.zetamac.com/)
 
@@ -35,6 +35,7 @@ Latest activity on 2026-12-27. Streaks count consecutive local practice days acr
 
 | Date | Activity | Result |
 | --- | --- | --- |
+| 2026-12-27 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 15 correct |
 | 2026-12-27 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 41 correct |
 | 2026-12-27 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 45 correct |
 | 2026-12-27 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 42 correct |
@@ -46,6 +47,5 @@ Latest activity on 2026-12-27. Streaks count consecutive local practice days acr
 | 2026-12-27 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 39 correct |
 | 2026-12-27 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 42 correct |
 | 2026-12-26 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 51 correct |
-| 2026-12-26 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 44 correct |
 
 <!-- quant-practice:end -->
