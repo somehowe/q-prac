@@ -2,6 +2,17 @@
   "version": 1,
   "entries": [
     {
+      "kind": "quant",
+      "at": "2026-12-29T03:08:37.144Z",
+      "day": "2026-12-28",
+      "id": "q-expecting-hth",
+      "url": "https://quantquestions.io/problems/expecting-hth",
+      "title": "Expecting HTH",
+      "difficulty": "Medium",
+      "topic": "Probability",
+      "editedAt": "2026-12-29T03:08:37.144Z"
+    },
+    {
       "kind": "zetamac",
       "at": "2026-12-29T01:37:45.833Z",
       "day": "2026-12-28",

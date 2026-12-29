@@ -7,17 +7,17 @@
 
 | Problems solved | Rounds played | Active days | Latest streak | Longest streak |
 | ---: | ---: | ---: | ---: | ---: |
-| 2 | 274 | 15 | 5 | 8 |
+| 3 | 274 | 15 | 5 | 8 |
 
 Latest activity on 2026-12-28. Streaks count consecutive local practice days across both sites.
 
 ### QuantQuestions
 
-**Easy** 2
+**Medium** 1 · **Easy** 2
 
 | Topic | Solved |
 | --- | ---: |
-| Probability | 2 |
+| Probability | 3 |
 
 [Browse all solves](practice/quantquestions/)
 
@@ -35,6 +35,7 @@ Latest activity on 2026-12-28. Streaks count consecutive local practice days acr
 
 | Date | Activity | Result |
 | --- | --- | --- |
+| 2026-12-28 | [Expecting HTH](practice/quantquestions/expecting-hth.md) | Medium · Probability |
 | 2026-12-28 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 44 correct |
 | 2026-12-28 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 53 correct |
 | 2026-12-28 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 34 correct |
@@ -46,6 +47,5 @@ Latest activity on 2026-12-28. Streaks count consecutive local practice days acr
 | 2026-12-27 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 41 correct |
 | 2026-12-27 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 45 correct |
 | 2026-12-27 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 42 correct |
-| 2026-12-27 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 46 correct |
 
 <!-- quant-practice:end -->
