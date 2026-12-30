@@ -2,6 +2,17 @@
   "version": 1,
   "entries": [
     {
+      "kind": "quant",
+      "at": "2026-12-30T17:34:30.696Z",
+      "day": "2026-12-30",
+      "id": "q-first-ace",
+      "url": "https://quantquestions.io/problems/first-ace",
+      "title": "First Ace",
+      "difficulty": "Medium",
+      "topic": "Probability",
+      "editedAt": "2026-12-30T17:34:30.696Z"
+    },
+    {
       "kind": "zetamac",
       "at": "2026-12-30T17:33:36.688Z",
       "day": "2026-12-30",
