@@ -2,6 +2,17 @@
   "version": 1,
   "entries": [
     {
+      "kind": "quant",
+      "at": "2026-12-30T04:50:58.256Z",
+      "day": "2026-12-29",
+      "id": "q-replacement-orbs",
+      "url": "https://quantquestions.io/problems/replacement-orbs",
+      "title": "Replacement Orbs",
+      "difficulty": "Easy",
+      "topic": "Probability",
+      "editedAt": "2026-12-30T04:50:58.256Z"
+    },
+    {
       "kind": "zetamac",
       "at": "2026-12-30T04:46:45.312Z",
       "day": "2026-12-29",
