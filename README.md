@@ -7,7 +7,7 @@
 
 | Problems solved | Rounds played | Active days | Latest streak | Longest streak |
 | ---: | ---: | ---: | ---: | ---: |
-| 5 | 308 | 17 | 7 | 8 |
+| 5 | 309 | 17 | 7 | 8 |
 
 Latest activity on 2026-12-30. Streaks count consecutive local practice days across both sites.
 
@@ -27,11 +27,11 @@ Latest activity on 2026-12-30. Streaks count consecutive local practice days acr
 
 Question analytics cover observed sessions, including interruptions. Score charts and round counts use completed rounds.
 
-**10,666 correct** in 616 minutes of timed practice.
+**10,706 correct** in 618 minutes of timed practice.
 
 | Duration | Rounds | Best | Average | Latest 10 avg. |
 | ---: | ---: | ---: | ---: | ---: |
-| 120 s | 308 | 55 | 34.6 | 44.4 |
+| 120 s | 309 | 55 | 34.6 | 43.4 |
 
 [Monthly logs](practice/zetamac/) · [Play Zetamac](https://arithmetic.zetamac.com/)
 
@@ -39,6 +39,7 @@ Question analytics cover observed sessions, including interruptions. Score chart
 
 | Date | Activity | Result |
 | --- | --- | --- |
+| 2026-12-30 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 40 correct |
 | 2026-12-30 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 41 correct |
 | 2026-12-29 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 42 correct |
 | 2026-12-29 | [Collecting Toys I](practice/quantquestions/collecting-toys-i.md) | Medium · Probability |
@@ -50,6 +51,5 @@ Question analytics cover observed sessions, including interruptions. Score chart
 | 2026-12-29 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 51 correct |
 | 2026-12-29 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 46 correct |
 | 2026-12-29 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 45 correct |
-| 2026-12-29 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 50 correct |
 
 <!-- quant-practice:end -->
