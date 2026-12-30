@@ -1,0 +1,207 @@
+{
+  "version": 1,
+  "kind": "zetamac",
+  "at": "2026-12-30T17:46:04.034Z",
+  "day": "2026-12-30",
+  "id": "z-4f0e1457-420f-4d9e-b849-68144c678337",
+  "score": 0,
+  "duration": 120,
+  "operations": [
+    "Addition",
+    "Subtraction",
+    "Multiplication",
+    "Division"
+  ],
+  "settings": "(2–100) + (2–100) · (2–12) × (2–100)",
+  "startedAt": "2026-12-30T17:46:02.069Z",
+  "status": "interrupted",
+  "reason": "recovered",
+  "ranges": {
+    "add_left_min": 2,
+    "add_left_max": 100,
+    "add_right_min": 2,
+    "add_right_max": 100,
+    "mul_left_min": 2,
+    "mul_left_max": 12,
+    "mul_right_min": 2,
+    "mul_right_max": 100
+  },
+  "elapsedMs": 1964,
+  "hidden": [],
+  "lateStart": false,
+  "stats": {
+    "seen": 1,
+    "solved": 0,
+    "clean": 0,
+    "cleanEligible": 0,
+    "cleanPct": null,
+    "corrections": 0,
+    "backspaces": 0,
+    "recoveryMs": 416,
+    "solveMs": {
+      "count": 0,
+      "mean": null,
+      "median": null,
+      "stdDev": null,
+      "p75": null,
+      "p90": null,
+      "p95": null
+    },
+    "firstDigitMs": {
+      "count": 1,
+      "mean": 1548,
+      "median": 1548,
+      "stdDev": 0,
+      "p75": 1548,
+      "p90": 1548,
+      "p95": 1548
+    },
+    "entryMs": {
+      "count": 0,
+      "mean": null,
+      "median": null,
+      "stdDev": null,
+      "p75": null,
+      "p90": null,
+      "p95": null
+    },
+    "wrongAttempts": 2,
+    "totalWrongToCorrectMs": 0,
+    "wrongToCorrectMs": {
+      "count": 0,
+      "mean": null,
+      "median": null,
+      "stdDev": null,
+      "p75": null,
+      "p90": null,
+      "p95": null
+    },
+    "digitGapMs": {
+      "count": 1,
+      "mean": 56,
+      "median": 56,
+      "stdDev": 0,
+      "p75": 56,
+      "p90": 56,
+      "p95": 56
+    },
+    "hiddenMs": 0
+  },
+  "byOperation": {
+    "subtraction": {
+      "seen": 1,
+      "solved": 0,
+      "clean": 0,
+      "cleanEligible": 0,
+      "cleanPct": null,
+      "corrections": 0,
+      "backspaces": 0,
+      "recoveryMs": 416,
+      "meanMs": null,
+      "medianMs": null,
+      "p90Ms": null,
+      "meanFirstDigitMs": 1548,
+      "meanEntryMs": null
+    }
+  },
+  "byPattern": {
+    "subtraction": {
+      "seen": 1,
+      "solved": 0,
+      "clean": 0,
+      "cleanEligible": 0,
+      "cleanPct": null,
+      "corrections": 0,
+      "backspaces": 0,
+      "recoveryMs": 416,
+      "meanMs": null,
+      "medianMs": null,
+      "p90Ms": null,
+      "meanFirstDigitMs": 1548,
+      "meanEntryMs": null
+    },
+    "left-digits-2": {
+      "seen": 1,
+      "solved": 0,
+      "clean": 0,
+      "cleanEligible": 0,
+      "cleanPct": null,
+      "corrections": 0,
+      "backspaces": 0,
+      "recoveryMs": 416,
+      "meanMs": null,
+      "medianMs": null,
+      "p90Ms": null,
+      "meanFirstDigitMs": 1548,
+      "meanEntryMs": null
+    },
+    "right-digits-1": {
+      "seen": 1,
+      "solved": 0,
+      "clean": 0,
+      "cleanEligible": 0,
+      "cleanPct": null,
+      "corrections": 0,
+      "backspaces": 0,
+      "recoveryMs": 416,
+      "meanMs": null,
+      "medianMs": null,
+      "p90Ms": null,
+      "meanFirstDigitMs": 1548,
+      "meanEntryMs": null
+    },
+    "two-digit-result": {
+      "seen": 1,
+      "solved": 0,
+      "clean": 0,
+      "cleanEligible": 0,
+      "cleanPct": null,
+      "corrections": 0,
+      "backspaces": 0,
+      "recoveryMs": 416,
+      "meanMs": null,
+      "medianMs": null,
+      "p90Ms": null,
+      "meanFirstDigitMs": 1548,
+      "meanEntryMs": null
+    },
+    "no-borrow": {
+      "seen": 1,
+      "solved": 0,
+      "clean": 0,
+      "cleanEligible": 0,
+      "cleanPct": null,
+      "corrections": 0,
+      "backspaces": 0,
+      "recoveryMs": 416,
+      "meanMs": null,
+      "medianMs": null,
+      "p90Ms": null,
+      "meanFirstDigitMs": 1548,
+      "meanEntryMs": null
+    }
+  },
+  "intervals": [
+    {
+      "fromMs": 0,
+      "toMs": 1964,
+      "seen": 1,
+      "solved": 0,
+      "clean": 0,
+      "cleanEligible": 0,
+      "cleanPct": null,
+      "corrections": 0,
+      "backspaces": 0,
+      "recoveryMs": 416,
+      "meanMs": null,
+      "medianMs": null,
+      "p90Ms": null,
+      "meanFirstDigitMs": 1548,
+      "meanEntryMs": null
+    }
+  ],
+  "slowest": [],
+  "questions": [
+    {"question":1,"expression":"27 - 6","left":27,"right":6,"operator":"-","operation":"subtraction","answer":21,"leftDigits":2,"rightDigits":1,"answerDigits":2,"borrows":0,"patterns":["subtraction","left-digits-2","right-digits-1","two-digit-result","no-borrow"],"startMs":0,"endMs":1964,"elapsedMs":1964,"hiddenMs":0,"solved":false,"unfinishedAtExpiry":false,"solveMs":null,"firstDigitMs":1548,"entryMs":null,"digitGapsMs":[56],"events":[[1548,"1","insert"],[1604,"19","insert"]],"wrongAttempts":[[1548,"1"],[1604,"19"]],"firstWrongMs":1548,"wrongToCorrectMs":null,"errorWindows":[[1548,null]],"recoveryMs":416,"corrections":0,"backspaces":0,"clean":null}
+  ]
+}
