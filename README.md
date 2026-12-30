@@ -7,7 +7,7 @@
 
 | Problems solved | Rounds played | Active days | Latest streak | Longest streak |
 | ---: | ---: | ---: | ---: | ---: |
-| 6 | 309 | 17 | 7 | 8 |
+| 6 | 310 | 17 | 7 | 8 |
 
 Latest activity on 2026-12-30. Streaks count consecutive local practice days across both sites.
 
@@ -27,11 +27,11 @@ Latest activity on 2026-12-30. Streaks count consecutive local practice days acr
 
 Question analytics cover observed sessions, including interruptions. Score charts and round counts use completed rounds.
 
-**10,706 correct** in 618 minutes of timed practice.
+**10,745 correct** in 620 minutes of timed practice.
 
 | Duration | Rounds | Best | Average | Latest 10 avg. |
 | ---: | ---: | ---: | ---: | ---: |
-| 120 s | 309 | 55 | 34.6 | 43.4 |
+| 120 s | 310 | 55 | 34.7 | 42.8 |
 
 [Monthly logs](practice/zetamac/) · [Play Zetamac](https://arithmetic.zetamac.com/)
 
@@ -39,6 +39,7 @@ Question analytics cover observed sessions, including interruptions. Score chart
 
 | Date | Activity | Result |
 | --- | --- | --- |
+| 2026-12-30 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 39 correct |
 | 2026-12-30 | [First Ace](practice/quantquestions/first-ace.md) | Medium · Probability |
 | 2026-12-30 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 40 correct |
 | 2026-12-30 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 41 correct |
@@ -50,6 +51,5 @@ Question analytics cover observed sessions, including interruptions. Score chart
 | 2026-12-29 | [Replacement Orbs](practice/quantquestions/replacement-orbs.md) | Easy · Probability |
 | 2026-12-29 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 38 correct |
 | 2026-12-29 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 51 correct |
-| 2026-12-29 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 46 correct |
 
 <!-- quant-practice:end -->
