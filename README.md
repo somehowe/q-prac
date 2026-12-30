@@ -7,7 +7,7 @@
 
 | Problems solved | Rounds played | Active days | Latest streak | Longest streak |
 | ---: | ---: | ---: | ---: | ---: |
-| 4 | 305 | 16 | 6 | 8 |
+| 4 | 306 | 16 | 6 | 8 |
 
 Latest activity on 2026-12-29. Streaks count consecutive local practice days across both sites.
 
@@ -23,11 +23,15 @@ Latest activity on 2026-12-29. Streaks count consecutive local practice days acr
 
 ### Zetamac
 
-**10,540 correct** in 610 minutes of timed practice.
+[Question data](practice/zetamac/sessions/) · [Guide](practice/zetamac/analytics/) · [Summary](practice/zetamac/analytics/summary.json) · [Operations](practice/zetamac/analytics/operation-stats.json) · [Patterns](practice/zetamac/analytics/pattern-stats.json)
+
+Question analytics cover observed sessions, including interruptions. Score charts and round counts use completed rounds.
+
+**10,583 correct** in 612 minutes of timed practice.
 
 | Duration | Rounds | Best | Average | Latest 10 avg. |
 | ---: | ---: | ---: | ---: | ---: |
-| 120 s | 305 | 55 | 34.6 | 45.4 |
+| 120 s | 306 | 55 | 34.6 | 45.0 |
 
 [Monthly logs](practice/zetamac/) · [Play Zetamac](https://arithmetic.zetamac.com/)
 
@@ -35,6 +39,7 @@ Latest activity on 2026-12-29. Streaks count consecutive local practice days acr
 
 | Date | Activity | Result |
 | --- | --- | --- |
+| 2026-12-29 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 43 correct |
 | 2026-12-29 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 44 correct |
 | 2026-12-29 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 44 correct |
 | 2026-12-29 | [Replacement Orbs](practice/quantquestions/replacement-orbs.md) | Easy · Probability |
@@ -46,6 +51,5 @@ Latest activity on 2026-12-29. Streaks count consecutive local practice days acr
 | 2026-12-29 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 49 correct |
 | 2026-12-29 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 40 correct |
 | 2026-12-29 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 47 correct |
-| 2026-12-29 | [Zetamac · 120 s](practice/zetamac/2026-12.md) | 48 correct |
 
 <!-- quant-practice:end -->
