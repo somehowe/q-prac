@@ -2,6 +2,17 @@
   "version": 1,
   "entries": [
     {
+      "kind": "quant",
+      "at": "2026-12-30T06:04:58.373Z",
+      "day": "2026-12-29",
+      "id": "q-collecting-toys-i",
+      "url": "https://quantquestions.io/problems/collecting-toys-i",
+      "title": "Collecting Toys I",
+      "difficulty": "Medium",
+      "topic": "Probability",
+      "editedAt": "2026-12-30T06:04:58.373Z"
+    },
+    {
       "kind": "zetamac",
       "at": "2026-12-30T06:02:19.967Z",
       "day": "2026-12-29",
