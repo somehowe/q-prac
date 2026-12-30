@@ -1,0 +1,259 @@
+{
+  "version": 1,
+  "kind": "zetamac",
+  "at": "2026-12-30T17:25:43.699Z",
+  "day": "2026-12-30",
+  "id": "z-f95488ff-9b81-4a6c-b6ed-95cab84f2e54",
+  "score": 1,
+  "duration": 120,
+  "operations": [
+    "Addition",
+    "Subtraction",
+    "Multiplication",
+    "Division"
+  ],
+  "settings": "(2–100) + (2–100) · (2–12) × (2–100)",
+  "startedAt": "2026-12-30T17:25:39.380Z",
+  "status": "interrupted",
+  "reason": "recovered",
+  "ranges": {
+    "add_left_min": 2,
+    "add_left_max": 100,
+    "add_right_min": 2,
+    "add_right_max": 100,
+    "mul_left_min": 2,
+    "mul_left_max": 12,
+    "mul_right_min": 2,
+    "mul_right_max": 100
+  },
+  "elapsedMs": 4319,
+  "hidden": [],
+  "lateStart": false,
+  "stats": {
+    "seen": 2,
+    "solved": 1,
+    "clean": 0,
+    "cleanEligible": 1,
+    "cleanPct": 0,
+    "corrections": 2,
+    "backspaces": 2,
+    "recoveryMs": 1909,
+    "solveMs": {
+      "count": 1,
+      "mean": 3955,
+      "median": 3955,
+      "stdDev": 0,
+      "p75": 3955,
+      "p90": 3955,
+      "p95": 3955
+    },
+    "firstDigitMs": {
+      "count": 1,
+      "mean": 1670,
+      "median": 1670,
+      "stdDev": 0,
+      "p75": 1670,
+      "p90": 1670,
+      "p95": 1670
+    },
+    "entryMs": {
+      "count": 1,
+      "mean": 2285,
+      "median": 2285,
+      "stdDev": 0,
+      "p75": 2285,
+      "p90": 2285,
+      "p95": 2285
+    },
+    "wrongAttempts": 3,
+    "totalWrongToCorrectMs": 2285,
+    "wrongToCorrectMs": {
+      "count": 1,
+      "mean": 2285,
+      "median": 2285,
+      "stdDev": 0,
+      "p75": 2285,
+      "p90": 2285,
+      "p95": 2285
+    },
+    "digitGapMs": {
+      "count": 3,
+      "mean": 761.67,
+      "median": 340,
+      "stdDev": 767.76,
+      "p75": 1089.5,
+      "p90": 1539.2,
+      "p95": 1689.1
+    },
+    "hiddenMs": 0
+  },
+  "byOperation": {
+    "subtraction": {
+      "seen": 2,
+      "solved": 1,
+      "clean": 0,
+      "cleanEligible": 1,
+      "cleanPct": 0,
+      "corrections": 2,
+      "backspaces": 2,
+      "recoveryMs": 1909,
+      "meanMs": 3955,
+      "medianMs": 3955,
+      "p90Ms": 3955,
+      "meanFirstDigitMs": 1670,
+      "meanEntryMs": 2285
+    }
+  },
+  "byPattern": {
+    "subtraction": {
+      "seen": 2,
+      "solved": 1,
+      "clean": 0,
+      "cleanEligible": 1,
+      "cleanPct": 0,
+      "corrections": 2,
+      "backspaces": 2,
+      "recoveryMs": 1909,
+      "meanMs": 3955,
+      "medianMs": 3955,
+      "p90Ms": 3955,
+      "meanFirstDigitMs": 1670,
+      "meanEntryMs": 2285
+    },
+    "left-digits-2": {
+      "seen": 2,
+      "solved": 1,
+      "clean": 0,
+      "cleanEligible": 1,
+      "cleanPct": 0,
+      "corrections": 2,
+      "backspaces": 2,
+      "recoveryMs": 1909,
+      "meanMs": 3955,
+      "medianMs": 3955,
+      "p90Ms": 3955,
+      "meanFirstDigitMs": 1670,
+      "meanEntryMs": 2285
+    },
+    "right-digits-2": {
+      "seen": 2,
+      "solved": 1,
+      "clean": 0,
+      "cleanEligible": 1,
+      "cleanPct": 0,
+      "corrections": 2,
+      "backspaces": 2,
+      "recoveryMs": 1909,
+      "meanMs": 3955,
+      "medianMs": 3955,
+      "p90Ms": 3955,
+      "meanFirstDigitMs": 1670,
+      "meanEntryMs": 2285
+    },
+    "two-digit-result": {
+      "seen": 2,
+      "solved": 1,
+      "clean": 0,
+      "cleanEligible": 1,
+      "cleanPct": 0,
+      "corrections": 2,
+      "backspaces": 2,
+      "recoveryMs": 1909,
+      "meanMs": 3955,
+      "medianMs": 3955,
+      "p90Ms": 3955,
+      "meanFirstDigitMs": 1670,
+      "meanEntryMs": 2285
+    },
+    "near-ten": {
+      "seen": 2,
+      "solved": 1,
+      "clean": 0,
+      "cleanEligible": 1,
+      "cleanPct": 0,
+      "corrections": 2,
+      "backspaces": 2,
+      "recoveryMs": 1909,
+      "meanMs": 3955,
+      "medianMs": 3955,
+      "p90Ms": 3955,
+      "meanFirstDigitMs": 1670,
+      "meanEntryMs": 2285
+    },
+    "near-hundred": {
+      "seen": 1,
+      "solved": 1,
+      "clean": 0,
+      "cleanEligible": 1,
+      "cleanPct": 0,
+      "corrections": 2,
+      "backspaces": 2,
+      "recoveryMs": 1909,
+      "meanMs": 3955,
+      "medianMs": 3955,
+      "p90Ms": 3955,
+      "meanFirstDigitMs": 1670,
+      "meanEntryMs": 2285
+    },
+    "round-and-compensate": {
+      "seen": 2,
+      "solved": 1,
+      "clean": 0,
+      "cleanEligible": 1,
+      "cleanPct": 0,
+      "corrections": 2,
+      "backspaces": 2,
+      "recoveryMs": 1909,
+      "meanMs": 3955,
+      "medianMs": 3955,
+      "p90Ms": 3955,
+      "meanFirstDigitMs": 1670,
+      "meanEntryMs": 2285
+    },
+    "no-borrow": {
+      "seen": 2,
+      "solved": 1,
+      "clean": 0,
+      "cleanEligible": 1,
+      "cleanPct": 0,
+      "corrections": 2,
+      "backspaces": 2,
+      "recoveryMs": 1909,
+      "meanMs": 3955,
+      "medianMs": 3955,
+      "p90Ms": 3955,
+      "meanFirstDigitMs": 1670,
+      "meanEntryMs": 2285
+    }
+  },
+  "intervals": [
+    {
+      "fromMs": 0,
+      "toMs": 4319,
+      "seen": 2,
+      "solved": 1,
+      "clean": 0,
+      "cleanEligible": 1,
+      "cleanPct": 0,
+      "corrections": 2,
+      "backspaces": 2,
+      "recoveryMs": 1909,
+      "meanMs": 3955,
+      "medianMs": 3955,
+      "p90Ms": 3955,
+      "meanFirstDigitMs": 1670,
+      "meanEntryMs": 2285
+    }
+  ],
+  "slowest": [
+    {
+      "question": 1,
+      "expression": "99 - 57",
+      "solveMs": 3955
+    }
+  ],
+  "questions": [
+    {"question":1,"expression":"99 - 57","left":99,"right":57,"operator":"-","operation":"subtraction","answer":42,"leftDigits":2,"rightDigits":2,"answerDigits":2,"borrows":0,"patterns":["subtraction","left-digits-2","right-digits-2","two-digit-result","near-ten","near-hundred","round-and-compensate","no-borrow"],"startMs":0,"endMs":3955,"elapsedMs":3955,"hiddenMs":0,"solved":true,"unfinishedAtExpiry":false,"solveMs":3955,"firstDigitMs":1670,"entryMs":2285,"digitGapsMs":[106,1839,340],"events":[[1670,"3","insert"],[1776,"32","insert"],[3450,"3","backspace"],[3579,"","backspace"],[3615,"4","insert"],[3955,"42","insert"]],"wrongAttempts":[[1670,"3"],[1776,"32"],[3450,"3"]],"firstWrongMs":1670,"wrongToCorrectMs":2285,"errorWindows":[[1670,3579]],"recoveryMs":1909,"corrections":2,"backspaces":2,"clean":false},
+    {"question":2,"expression":"38 - 26","left":38,"right":26,"operator":"-","operation":"subtraction","answer":12,"leftDigits":2,"rightDigits":2,"answerDigits":2,"borrows":0,"patterns":["subtraction","left-digits-2","right-digits-2","two-digit-result","near-ten","round-and-compensate","no-borrow"],"startMs":3955,"endMs":4319,"elapsedMs":364,"hiddenMs":0,"solved":false,"unfinishedAtExpiry":false,"solveMs":null,"firstDigitMs":null,"entryMs":null,"digitGapsMs":[],"events":[],"wrongAttempts":[],"firstWrongMs":null,"wrongToCorrectMs":null,"errorWindows":[],"recoveryMs":0,"corrections":0,"backspaces":0,"clean":null}
+  ]
+}
