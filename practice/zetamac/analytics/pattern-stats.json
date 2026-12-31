@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "sessions": 35,
-  "lastAddedId": "z-1d316c9c-df10-4b3d-98c6-e86c6409225b",
+  "sessions": 36,
+  "lastAddedId": "z-0fc7668f-e1ea-44c6-8c2b-a8b9fe592c1e",
   "byPattern": {
     "addition": {
       "seen": 201,
@@ -88,25 +88,25 @@
       "cleanPct": 85.71
     },
     "crossing-100": {
-      "seen": 500,
-      "solved": 482,
-      "timed": 482,
-      "totalSolveMs": 1491308,
-      "firstDigits": 486,
-      "totalFirstDigitMs": 1156688,
-      "entries": 482,
-      "totalEntryMs": 347563,
-      "clean": 375,
-      "cleanEligible": 482,
+      "seen": 502,
+      "solved": 483,
+      "timed": 483,
+      "totalSolveMs": 1494537,
+      "firstDigits": 487,
+      "totalFirstDigitMs": 1159861,
+      "entries": 483,
+      "totalEntryMs": 347619,
+      "clean": 376,
+      "cleanEligible": 483,
       "corrections": 257,
       "backspaces": 257,
       "wrongAttempts": 343,
       "recoveryMs": 171064,
       "hiddenMs": 2078,
-      "meanMs": 3094,
-      "meanFirstDigitMs": 2380.02,
-      "meanEntryMs": 721.09,
-      "cleanPct": 77.8
+      "meanMs": 3094.28,
+      "meanFirstDigitMs": 2381.64,
+      "meanEntryMs": 719.71,
+      "cleanPct": 77.85
     },
     "difference-of-squares": {
       "seen": 13,
@@ -151,25 +151,25 @@
       "cleanPct": 86.67
     },
     "division": {
-      "seen": 185,
-      "solved": 178,
-      "timed": 178,
-      "totalSolveMs": 546373,
-      "firstDigits": 179,
-      "totalFirstDigitMs": 434002,
-      "entries": 178,
-      "totalEntryMs": 115797,
-      "clean": 144,
-      "cleanEligible": 178,
+      "seen": 186,
+      "solved": 179,
+      "timed": 179,
+      "totalSolveMs": 549602,
+      "firstDigits": 180,
+      "totalFirstDigitMs": 437175,
+      "entries": 179,
+      "totalEntryMs": 115853,
+      "clean": 145,
+      "cleanEligible": 179,
       "corrections": 74,
       "backspaces": 74,
       "wrongAttempts": 99,
       "recoveryMs": 60646,
       "hiddenMs": 0,
-      "meanMs": 3069.51,
-      "meanFirstDigitMs": 2424.59,
-      "meanEntryMs": 650.54,
-      "cleanPct": 80.9
+      "meanMs": 3070.4,
+      "meanFirstDigitMs": 2428.75,
+      "meanEntryMs": 647.22,
+      "cleanPct": 81.01
     },
     "divisor-10": {
       "seen": 16,
@@ -340,25 +340,25 @@
       "cleanPct": 93.33
     },
     "divisor-7": {
-      "seen": 21,
-      "solved": 21,
-      "timed": 21,
-      "totalSolveMs": 57197,
-      "firstDigits": 21,
-      "totalFirstDigitMs": 53429,
-      "entries": 21,
-      "totalEntryMs": 3768,
-      "clean": 20,
-      "cleanEligible": 21,
+      "seen": 22,
+      "solved": 22,
+      "timed": 22,
+      "totalSolveMs": 60426,
+      "firstDigits": 22,
+      "totalFirstDigitMs": 56602,
+      "entries": 22,
+      "totalEntryMs": 3824,
+      "clean": 21,
+      "cleanEligible": 22,
       "corrections": 1,
       "backspaces": 1,
       "wrongAttempts": 1,
       "recoveryMs": 262,
       "hiddenMs": 0,
-      "meanMs": 2723.67,
-      "meanFirstDigitMs": 2544.24,
-      "meanEntryMs": 179.43,
-      "cleanPct": 95.24
+      "meanMs": 2746.64,
+      "meanFirstDigitMs": 2572.82,
+      "meanEntryMs": 173.82,
+      "cleanPct": 95.45
     },
     "divisor-8": {
       "seen": 24,
@@ -403,7 +403,7 @@
       "cleanPct": 63.16
     },
     "double-and-halve": {
-      "seen": 147,
+      "seen": 148,
       "solved": 138,
       "timed": 138,
       "totalSolveMs": 374664,
@@ -487,7 +487,7 @@
       "cleanPct": 100
     },
     "factor-11": {
-      "seen": 19,
+      "seen": 20,
       "solved": 19,
       "timed": 19,
       "totalSolveMs": 45923,
@@ -2188,7 +2188,7 @@
       "cleanPct": 0
     },
     "factor-96": {
-      "seen": 1,
+      "seen": 2,
       "solved": 1,
       "timed": 1,
       "totalSolveMs": 6398,
@@ -2272,7 +2272,7 @@
       "cleanPct": 100
     },
     "four-digit-result": {
-      "seen": 3,
+      "seen": 4,
       "solved": 3,
       "timed": 3,
       "totalSolveMs": 16817,
@@ -2314,7 +2314,7 @@
       "cleanPct": 77.12
     },
     "left-digits-2": {
-      "seen": 362,
+      "seen": 363,
       "solved": 347,
       "timed": 347,
       "totalSolveMs": 776694,
@@ -2335,25 +2335,25 @@
       "cleanPct": 83.57
     },
     "left-digits-3": {
-      "seen": 253,
-      "solved": 244,
-      "timed": 244,
-      "totalSolveMs": 798804,
-      "firstDigits": 245,
-      "totalFirstDigitMs": 629617,
-      "entries": 244,
-      "totalEntryMs": 172613,
-      "clean": 191,
-      "cleanEligible": 244,
+      "seen": 254,
+      "solved": 245,
+      "timed": 245,
+      "totalSolveMs": 802033,
+      "firstDigits": 246,
+      "totalFirstDigitMs": 632790,
+      "entries": 245,
+      "totalEntryMs": 172669,
+      "clean": 192,
+      "cleanEligible": 245,
       "corrections": 124,
       "backspaces": 124,
       "wrongAttempts": 166,
       "recoveryMs": 91722,
       "hiddenMs": 2078,
-      "meanMs": 3273.79,
-      "meanFirstDigitMs": 2569.87,
-      "meanEntryMs": 707.43,
-      "cleanPct": 78.28
+      "meanMs": 3273.6,
+      "meanFirstDigitMs": 2572.32,
+      "meanEntryMs": 704.77,
+      "cleanPct": 78.37
     },
     "left-digits-4": {
       "seen": 6,
@@ -2503,7 +2503,7 @@
       "cleanPct": 92.86
     },
     "multiplication": {
-      "seen": 190,
+      "seen": 191,
       "solved": 179,
       "timed": 179,
       "totalSolveMs": 487004,
@@ -2524,7 +2524,7 @@
       "cleanPct": 79.33
     },
     "multiply-by-eleven": {
-      "seen": 19,
+      "seen": 20,
       "solved": 19,
       "timed": 19,
       "totalSolveMs": 45923,
@@ -2629,7 +2629,7 @@
       "cleanPct": 100
     },
     "near-hundred": {
-      "seen": 66,
+      "seen": 67,
       "solved": 62,
       "timed": 62,
       "totalSolveMs": 235534,
@@ -2650,7 +2650,7 @@
       "cleanPct": 69.35
     },
     "near-ten": {
-      "seen": 473,
+      "seen": 474,
       "solved": 451,
       "timed": 451,
       "totalSolveMs": 1335570,
@@ -2818,28 +2818,28 @@
       "cleanPct": 100
     },
     "right-digits-1": {
-      "seen": 181,
-      "solved": 173,
-      "timed": 173,
-      "totalSolveMs": 501016,
-      "firstDigits": 175,
-      "totalFirstDigitMs": 395200,
-      "entries": 173,
-      "totalEntryMs": 110790,
-      "clean": 143,
-      "cleanEligible": 173,
+      "seen": 182,
+      "solved": 174,
+      "timed": 174,
+      "totalSolveMs": 504245,
+      "firstDigits": 176,
+      "totalFirstDigitMs": 398373,
+      "entries": 174,
+      "totalEntryMs": 110846,
+      "clean": 144,
+      "cleanEligible": 174,
       "corrections": 66,
       "backspaces": 66,
       "wrongAttempts": 87,
       "recoveryMs": 59324,
       "hiddenMs": 0,
-      "meanMs": 2896.05,
-      "meanFirstDigitMs": 2258.29,
-      "meanEntryMs": 640.4,
-      "cleanPct": 82.66
+      "meanMs": 2897.96,
+      "meanFirstDigitMs": 2263.48,
+      "meanEntryMs": 637.05,
+      "cleanPct": 82.76
     },
     "right-digits-2": {
-      "seen": 594,
+      "seen": 595,
       "solved": 567,
       "timed": 567,
       "totalSolveMs": 1474192,
@@ -2881,7 +2881,7 @@
       "cleanPct": 88.89
     },
     "round-and-compensate": {
-      "seen": 381,
+      "seen": 382,
       "solved": 364,
       "timed": 364,
       "totalSolveMs": 981108,
@@ -2986,25 +2986,25 @@
       "cleanPct": 78.69
     },
     "two-digit-result": {
-      "seen": 494,
-      "solved": 470,
-      "timed": 470,
-      "totalSolveMs": 1255867,
-      "firstDigits": 474,
-      "totalFirstDigitMs": 1014062,
-      "entries": 470,
-      "totalEntryMs": 250277,
-      "clean": 383,
-      "cleanEligible": 470,
+      "seen": 495,
+      "solved": 471,
+      "timed": 471,
+      "totalSolveMs": 1259096,
+      "firstDigits": 475,
+      "totalFirstDigitMs": 1017235,
+      "entries": 471,
+      "totalEntryMs": 250333,
+      "clean": 384,
+      "cleanEligible": 471,
       "corrections": 195,
       "backspaces": 195,
       "wrongAttempts": 258,
       "recoveryMs": 127670,
       "hiddenMs": 2078,
-      "meanMs": 2672.06,
-      "meanFirstDigitMs": 2139.37,
-      "meanEntryMs": 532.5,
-      "cleanPct": 81.49
+      "meanMs": 2673.24,
+      "meanFirstDigitMs": 2141.55,
+      "meanEntryMs": 531.49,
+      "cleanPct": 81.53
     }
   }
 }
