@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "sessions": 64,
-  "lastAddedId": "z-2e0cea40-6479-40d4-b869-d01cae895a0d",
+  "sessions": 65,
+  "lastAddedId": "z-821fc0a2-7ad7-4b6b-89c7-3a600186d960",
   "byOperation": {
     "addition": {
       "seen": 351,
@@ -25,25 +25,25 @@
       "cleanPct": 84.21
     },
     "division": {
-      "seen": 341,
-      "solved": 327,
-      "timed": 327,
-      "totalSolveMs": 980966,
-      "firstDigits": 329,
-      "totalFirstDigitMs": 780179,
-      "entries": 327,
-      "totalEntryMs": 207243,
+      "seen": 343,
+      "solved": 328,
+      "timed": 328,
+      "totalSolveMs": 998261,
+      "firstDigits": 330,
+      "totalFirstDigitMs": 780374,
+      "entries": 328,
+      "totalEntryMs": 224343,
       "clean": 264,
-      "cleanEligible": 327,
-      "corrections": 131,
-      "backspaces": 131,
-      "wrongAttempts": 167,
-      "recoveryMs": 93216,
+      "cleanEligible": 328,
+      "corrections": 137,
+      "backspaces": 137,
+      "wrongAttempts": 175,
+      "recoveryMs": 96612,
       "hiddenMs": 0,
-      "meanMs": 2999.9,
-      "meanFirstDigitMs": 2371.36,
-      "meanEntryMs": 633.77,
-      "cleanPct": 80.73
+      "meanMs": 3043.48,
+      "meanFirstDigitMs": 2364.77,
+      "meanEntryMs": 683.97,
+      "cleanPct": 80.49
     },
     "multiplication": {
       "seen": 363,
@@ -67,25 +67,25 @@
       "cleanPct": 79.06
     },
     "subtraction": {
-      "seen": 378,
-      "solved": 361,
-      "timed": 361,
-      "totalSolveMs": 898332,
-      "firstDigits": 366,
-      "totalFirstDigitMs": 735697,
-      "entries": 361,
-      "totalEntryMs": 171766,
-      "clean": 285,
-      "cleanEligible": 361,
+      "seen": 380,
+      "solved": 363,
+      "timed": 363,
+      "totalSolveMs": 900556,
+      "firstDigits": 368,
+      "totalFirstDigitMs": 737776,
+      "entries": 363,
+      "totalEntryMs": 171911,
+      "clean": 287,
+      "cleanEligible": 363,
       "corrections": 169,
       "backspaces": 169,
       "wrongAttempts": 233,
       "recoveryMs": 90662,
       "hiddenMs": 2078,
-      "meanMs": 2488.45,
-      "meanFirstDigitMs": 2010.1,
-      "meanEntryMs": 475.81,
-      "cleanPct": 78.95
+      "meanMs": 2480.87,
+      "meanFirstDigitMs": 2004.83,
+      "meanEntryMs": 473.58,
+      "cleanPct": 79.06
     }
   }
 }
