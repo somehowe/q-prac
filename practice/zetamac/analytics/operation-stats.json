@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "sessions": 62,
-  "lastAddedId": "z-7e8b4737-fd59-4382-abc1-ac101c31dda0",
+  "sessions": 63,
+  "lastAddedId": "z-6c35d009-14f8-436d-a23f-9deb00a40bb6",
   "byOperation": {
     "addition": {
       "seen": 340,
@@ -25,7 +25,7 @@
       "cleanPct": 84.29
     },
     "division": {
-      "seen": 336,
+      "seen": 337,
       "solved": 323,
       "timed": 323,
       "totalSolveMs": 967460,
@@ -67,25 +67,25 @@
       "cleanPct": 78.85
     },
     "subtraction": {
-      "seen": 367,
-      "solved": 351,
-      "timed": 351,
-      "totalSolveMs": 863318,
-      "firstDigits": 355,
-      "totalFirstDigitMs": 708393,
-      "entries": 351,
-      "totalEntryMs": 160948,
+      "seen": 368,
+      "solved": 352,
+      "timed": 352,
+      "totalSolveMs": 873011,
+      "firstDigits": 356,
+      "totalFirstDigitMs": 712638,
+      "entries": 352,
+      "totalEntryMs": 166396,
       "clean": 280,
-      "cleanEligible": 351,
-      "corrections": 156,
-      "backspaces": 156,
-      "wrongAttempts": 213,
-      "recoveryMs": 84885,
+      "cleanEligible": 352,
+      "corrections": 158,
+      "backspaces": 158,
+      "wrongAttempts": 216,
+      "recoveryMs": 85894,
       "hiddenMs": 2078,
-      "meanMs": 2459.6,
-      "meanFirstDigitMs": 1995.47,
-      "meanEntryMs": 458.54,
-      "cleanPct": 79.77
+      "meanMs": 2480.14,
+      "meanFirstDigitMs": 2001.79,
+      "meanEntryMs": 472.72,
+      "cleanPct": 79.55
     }
   }
 }
