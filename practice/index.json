@@ -2,6 +2,17 @@
   "version": 1,
   "entries": [
     {
+      "kind": "quant",
+      "at": "2027-01-01T15:53:50.758Z",
+      "day": "2027-01-01",
+      "id": "q-over-3-heads",
+      "url": "https://quantquestions.io/problems/over-3-heads",
+      "title": "2 In A Row",
+      "difficulty": "Medium",
+      "topic": "Probability",
+      "editedAt": "2027-01-01T15:53:50.758Z"
+    },
+    {
       "kind": "zetamac",
       "at": "2027-01-01T15:33:13.080Z",
       "day": "2027-01-01",
